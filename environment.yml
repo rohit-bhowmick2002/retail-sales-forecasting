@@ -1,0 +1,19 @@
+name: retail-forecasting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - xgboost
+  - prophet
+  - streamlit
+  - plotly
+  - pillow
+  - pip
+  - pip:
+    - -r requirements.txt
